@@ -1,5 +1,7 @@
 # Pricing: Puerto Rico and US mainland
 
+Spanish translation: [es/03-pricing-us-pr.md](es/03-pricing-us-pr.md).
+
 Checked 2026-12-09. Confidence tags: V3 = three or more independent sources, V2 = two, V1 = one, EST = estimate derived here. Re-check rates every six months.
 
 ## Estimation method
