@@ -1,0 +1,14 @@
+{
+  "project": "devgio-agentkit",
+  "version": "1.0.0",
+  "notes": "Task list for this repository, in the format the DevGio workflow and ralph-loop scripts use.",
+  "tasks": [
+    {"id": "V1-01", "title": "Plugin and marketplace manifests", "owner": "skill-eval-doctor", "acceptance": ["claude plugin validate . passes"], "depends_on": [], "passes": true},
+    {"id": "V1-02", "title": "26 agents from one source", "owner": "skill-eval-doctor", "acceptance": ["scripts/agents_src.py --check exits 0", "validate.py reports 0 errors"], "depends_on": ["V1-01"], "passes": true},
+    {"id": "V1-03", "title": "Router skill and 13 research-checked references", "owner": "research-intelligence-analyst", "acceptance": ["every volatile fact has a date and confidence tag", "no broken relative links"], "depends_on": ["V1-01"], "passes": true},
+    {"id": "V1-04", "title": "Cross-platform hooks with tests", "owner": "security-ip-legal-auditor", "acceptance": ["node --test tests/hooks.test.mjs passes"], "depends_on": ["V1-01"], "passes": true},
+    {"id": "V1-05", "title": "rd_sim_router with classical baseline", "owner": "rd-sim-router", "acceptance": ["self-test exits 0", "unit tests pass"], "depends_on": [], "passes": true},
+    {"id": "V1-06", "title": "Live trigger evals against a model", "owner": "agent-eval (future)", "acceptance": ["precision and recall reported for trigger-evals.json"], "depends_on": ["V1-03"], "passes": false},
+    {"id": "V1-07", "title": "Grok Build plugin manifest once its schema is documented by xAI", "owner": "skill-eval-doctor", "acceptance": ["schema confirmed in docs.x.ai", "grok plugin install works"], "depends_on": ["V1-01"], "passes": false}
+  ]
+}

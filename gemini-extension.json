@@ -1,0 +1,6 @@
+{
+  "name": "devgio-agentkit",
+  "version": "1.0.0",
+  "description": "DevGio AgentKit operating rules and studio routing for Gemini CLI.",
+  "contextFileName": "AGENTS.md"
+}

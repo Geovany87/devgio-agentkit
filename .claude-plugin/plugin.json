@@ -1,0 +1,25 @@
+{
+  "name": "devgio-agentkit",
+  "displayName": "DevGio AgentKit",
+  "version": "1.0.0",
+  "description": "A studio of 26 specialist agents plus one router skill for Claude Code: plan-first worktree workflow, web and API engineering, brand and 12x12 logo blueprints, licensing checks, US vs Puerto Rico project quotes, security and MCP review, industrial and embedded engineering, and classical-first R&D simulation. Research-backed and built with Claude Code.",
+  "author": {
+    "name": "Geovany Cardoza Velez (DevGio)",
+    "url": "https://github.com/Geovany87"
+  },
+  "homepage": "https://github.com/Geovany87/devgio-agentkit",
+  "repository": "https://github.com/Geovany87/devgio-agentkit",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "skills",
+    "workflow",
+    "worktrees",
+    "brand",
+    "logo",
+    "pricing",
+    "security",
+    "industrial",
+    "puerto-rico"
+  ]
+}

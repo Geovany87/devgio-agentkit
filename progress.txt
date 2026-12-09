@@ -1,0 +1,3 @@
+2026-12-09 V1: rebuilt as a Claude Code plugin; plugin agents ignore permissionMode/hooks/mcpServers, so read-only agents use disallowedTools.
+2026-12-09 V1: hooks use node exec form; pwsh is not on most machines and Git Bash/PowerShell differ on Windows.
+2026-12-09 V1: YAML frontmatter values containing ': ' must be quoted; the validator now catches it.

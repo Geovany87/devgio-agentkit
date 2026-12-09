@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 16 16" width="480" height="480" role="img" aria-labelledby="t d">
+  <title id="t">DevGio 12 x 12 logo construction grid</title>
+  <desc id="d">A 12 by 12 unit grid with a 1.5 unit clear-space boundary, center lines, 45 degree diagonals and a circle guide. Draw the mark inside the solid square.</desc>
+  <defs>
+    <pattern id="unit" width="1" height="1" patternUnits="userSpaceOnUse">
+      <path d="M1 0H0V1" fill="none" stroke="#CBD5E1" stroke-width="0.03"/>
+    </pattern>
+  </defs>
+  <!-- clear space: 1.5u around the 12u artboard -->
+  <rect x="-1.5" y="-1.5" width="15" height="15" fill="none" stroke="#F59E0B" stroke-width="0.05" stroke-dasharray="0.3 0.2"/>
+  <!-- 12 x 12 unit grid -->
+  <rect x="0" y="0" width="12" height="12" fill="url(#unit)"/>
+  <rect x="0" y="0" width="12" height="12" fill="none" stroke="#0F172A" stroke-width="0.06"/>
+  <!-- center lines and halves -->
+  <path d="M6 0V12M0 6H12" stroke="#2563EB" stroke-width="0.05"/>
+  <!-- 45 degree diagonals -->
+  <path d="M0 0L12 12M12 0L0 12" stroke="#94A3B8" stroke-width="0.04"/>
+  <!-- circle guides: full (r=6) and inner (r=3) -->
+  <circle cx="6" cy="6" r="6" fill="none" stroke="#94A3B8" stroke-width="0.04"/>
+  <circle cx="6" cy="6" r="3" fill="none" stroke="#94A3B8" stroke-width="0.04"/>
+  <!-- overshoot band for rounds: 0.5u above and below -->
+  <rect x="0" y="-0.5" width="12" height="0.5" fill="#2563EB" fill-opacity="0.08"/>
+  <rect x="0" y="12" width="12" height="0.5" fill="#2563EB" fill-opacity="0.08"/>
+</svg>

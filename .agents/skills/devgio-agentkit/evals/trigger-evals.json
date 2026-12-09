@@ -1,0 +1,23 @@
+{
+  "skill": "devgio-agentkit",
+  "version": "1.0.0",
+  "notes": "Trigger evals for the router skill. should_trigger prompts must load devgio-agentkit; should_not_trigger prompts must not. Run with a live model to measure; static validation only checks the format.",
+  "should_trigger": [
+    "Design a minimalist logo for my bakery in San Juan and tell me what I need to check before using it",
+    "Quote a 6-page bilingual website with booking for a salon in Puerto Rico and compare it with mainland pricing",
+    "Plan and build an admin panel with login for my client's inventory app",
+    "Review this MCP server before I install it",
+    "Write a Fanuc program header and a PLC state machine for a pick-and-place cell",
+    "Can quantum computing help us cut our slow Playwright test suite?",
+    "Find small businesses in Philadelphia without websites and draft outreach emails",
+    "Make three Instagram Reels scripts and a business card for a new food truck",
+    "Create a landing page for my cousin's food truck in Ponce",
+    "Make me a simple app to track my clients and invoices"
+  ],
+  "should_not_trigger": [
+    "Fix the typo 'teh' on line 12 of README.md",
+    "What time is it in San Juan right now?",
+    "Translate 'good morning' into Spanish",
+    "What is 17 times 23?"
+  ]
+}

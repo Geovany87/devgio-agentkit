@@ -1,0 +1,21 @@
+{
+  "name": "devgio",
+  "owner": {
+    "name": "Geovany Cardoza Velez (DevGio)",
+    "url": "https://github.com/Geovany87"
+  },
+  "metadata": {
+    "description": "DevGio open-source plugins for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "devgio-agentkit",
+      "source": "./",
+      "description": "Studio of specialist agents and a router skill: plan-first worktree workflow, engineering, brand, pricing, security, industrial and R&D.",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": ["agents", "workflow", "brand", "pricing", "security", "industrial"]
+    }
+  ]
+}

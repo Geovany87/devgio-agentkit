@@ -1,0 +1,6 @@
+---
+description: DevGio AgentKit operating rules (plan first, git worktrees, test-first, verify before done)
+alwaysApply: true
+---
+
+Follow `AGENTS.md` in the repository root: triage the request, plan before building, never build on `main` (one task per git worktree), test first, and do not claim done without fresh passing command output. Domain references live in `skills/devgio-agentkit/references/`.
