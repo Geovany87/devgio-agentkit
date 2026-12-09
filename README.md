@@ -88,6 +88,9 @@ python scripts/sync_mirrors.py --check  # .agents/skills mirror
 claude plugin validate .
 ```
 
+## Contribute
+This project is open to every developer. Fork it, improve an agent or a reference, update a fact that changed, or add a skill, then open a pull request. Start with a [`good first issue`](https://github.com/Geovany87/devgio-agentkit/labels/good%20first%20issue), ask in [Discussions](https://github.com/Geovany87/devgio-agentkit/discussions), and read [CONTRIBUTING.md](CONTRIBUTING.md). Test your change locally with `claude --plugin-dir .`.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/COMPARISON-WITH-SUPERPOWERS.md](docs/COMPARISON-WITH-SUPERPOWERS.md).
 
 ## Credits

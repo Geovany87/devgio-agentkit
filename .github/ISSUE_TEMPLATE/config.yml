@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Geovany87/devgio-agentkit/discussions
+    about: Ask how to use the plugin or discuss an idea before building it.
+  - name: Report a security vulnerability
+    url: https://github.com/Geovany87/devgio-agentkit/security/advisories/new
+    about: Please report security problems privately, not in a public issue.

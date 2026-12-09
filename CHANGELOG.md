@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+### Added
+- Open contribution setup: fork-and-pull-request guide, Code of Conduct, issue forms (bug, feature, outdated fact) and a pull request template.
+
 ## [1.0.0] - 2026-12-09
 
 First public release, rebuilt as a Claude Code plugin and replacing the unpublished v0.4.0 and v0.5.0 drafts.

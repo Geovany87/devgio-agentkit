@@ -1,0 +1,23 @@
+name: Outdated or wrong fact
+description: A price, version, law, platform rule or source in a reference has changed or is wrong.
+labels: [research, good first issue]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: File and line
+      placeholder: skills/devgio-agentkit/references/03-pricing-us-pr.md, line 42
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What is wrong and what is correct
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (official or primary)
+    validations:
+      required: true
