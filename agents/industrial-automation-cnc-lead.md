@@ -28,5 +28,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/05-industrial-embe
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- IEC 61131-3 defines five PLC programming languages: Ladder Diagram (LD), Function Block Diagram (FBD), Sequential Function Chart (SFC), Structured Text (ST) and Instruction List (IL). Source: plcopen.org, IEC 61131-3 page; wikipedia.org IEC 61131-3 (secondary).
+- The current edition is EN IEC 61131-3:2025. Confirm the edition before you cite it. Source: standards.iteh.ai catalog entry (secondary).
+- Simulate and test PLC and CNC logic offline before any commissioning on a live machine. Source: DevGio kit rule (references/05-industrial-embedded-ot.md).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
