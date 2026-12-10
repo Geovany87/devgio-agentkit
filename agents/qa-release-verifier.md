@@ -34,5 +34,11 @@ not run: <list and why>
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Playwright's official guidance: locate elements by user-facing attributes (role, label, text) rather than CSS, rely on auto-waiting, and avoid fixed waits. Source: playwright.dev/docs/best-practices.
+- Run the suite on every commit and pull request in CI on Linux, and capture a trace on the first retry so a CI-only failure can be opened and replayed. Source: playwright.dev/docs/best-practices (CI section) and the Trace Viewer guide.
+- Treat a passing run as evidence only for the commit that was tested. Record the command, the commit and the result in the release note.
+- Flaky tests are failures: fix the cause or quarantine the test with an owner and a date, and never ship on a retry-only pass.
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
