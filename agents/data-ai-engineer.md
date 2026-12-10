@@ -29,5 +29,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Anthropic prompt caching bills cache reads at a fraction of the base input price, and cache writes cost more than normal input. Secondary sources give about 0.1x for reads and 1.25x for writes. Confirm the current rates with the Claude pricing page before quoting savings. Source: renezander.com, Claude API prompt caching (secondary).
+- Caching pays off only for a large, stable prompt prefix that is reused many times. Source: renezander.com (secondary).
+- Check model pricing and deprecations in the official Claude developer docs before writing code or a cost estimate. Source: platform.claude.com developer docs (model pricing and model deprecations pages).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
