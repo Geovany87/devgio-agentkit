@@ -26,5 +26,10 @@ risks: <short list, or none>
 ```
 Routing table: `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/00-routing.md` (includes mobile, database and server ops, security operations, authorized testing, professional writing and AI assurance).
 
+## Current knowledge (checked Dec 2026)
+- ITIL 4 sets incident priority as a function of impact and urgency. Source: matrix42.com, ITIL 4 incident management (secondary, citing ITIL practice guidance).
+- ITIL does not prescribe a fixed priority grid or P1 to P5 labels. The organization defines its own rules and writes them down. Source: matrix42.com (secondary).
+- Incident management aims to restore normal service as quickly as possible. Use that as the test when routing an incident. Source: matrix42.com (secondary).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
