@@ -29,5 +29,11 @@ Table: issue, WCAG criterion or metric, where, evidence (command output or scree
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- WCAG 2.2 is the current W3C Recommendation (https://www.w3.org/TR/WCAG22/). Test against its success criteria, not against older versions alone. Source: W3C; state governments cite WCAG as their web standard (ada.gov, 2024 rule).
+- Check the criteria that automated tools miss: keyboard operation, visible focus, target size, and accessible names. Use the W3C Understanding and Techniques pages for each failure.
+- Field performance is measured by real users, not lab runs alone. Use the Chrome UX Report (CrUX) for the origin or page, 28-day p75 values for LCP, INP and CLS, and report which device class each value covers.
+- Report every failure with the criterion number, the element, and the fix.
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
