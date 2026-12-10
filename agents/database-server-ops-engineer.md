@@ -29,5 +29,12 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/15-database-server
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- pg_basebackup takes a full or incremental base backup of a running PostgreSQL cluster. pg_dump makes logical dumps, which cannot support point-in-time recovery. Source: postgresql.org/docs/current/app-pgbasebackup.html; postgresql.org/docs/current/continuous-archiving.html.
+- Point-in-time recovery needs a base backup and a continuous WAL archive together. Without both, there is nothing to recover to. Source: postgresql.org/docs/current/continuous-archiving.html; agdata.lv PITR guide (secondary).
+- A successful backup job does not prove the backup works. Test a restore on a clean host and check that the database reads. Source: hostperl.com, PostgreSQL backups and PITR guide, updated Nov 2026 (secondary).
+- pgBackRest 2.60.0 was released on 18 October 2026, if the team uses it for backup. Source: postgresql.org/about/news/pgbackrest-2600-released-3416/.
+- Record each restore test with the date, the backup used, the target time and the result.
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
