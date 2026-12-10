@@ -530,6 +530,16 @@ Read `{REF}17-ai-assurance.md` and `{REF}06-security-mcp-supply-chain.md`.
 ]
 
 
+import os as _os
+import sys as _sys
+
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from knowledge_src import KNOWLEDGE  # per-agent researched knowledge, one entry per agent
+
+for _a in AGENTS:
+    if _a["name"] in KNOWLEDGE:
+        _a["body"] = _a["body"].rstrip() + "\n\n" + KNOWLEDGE[_a["name"]].strip()
+
 IMPECCABLE_RULE = """## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished."""
 WEB_IMPECCABLE = {
