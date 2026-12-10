@@ -32,7 +32,7 @@ Objective, what you did (with file paths), checks actually run and their results
 - Environment variable changes on Vercel apply only to new deployments. A running deployment keeps the values it was built with, so redeploy after a change. Source: vercel.com/docs/environment-variables (troubleshooting table).
 - Scope each variable to Production, Preview or both. Production values apply to the next production deployment, and Preview values apply to preview deployments. Source: vercel.com/docs/environment-variables.
 - NEXT_PUBLIC_ variables are inlined into the browser bundle at build time. Dynamic lookups such as process.env[name] are not inlined, so reference the full variable name. Source: vercel.com/docs/environment-variables.
-- In Turborepo, list environment variables in turbo.json (task env or globalEnv) so the cache key changes when they change. Source: vercel.com/docs/environment-variables.
+- In Turborepo, list environment variables in turbo.json (env for a task, or global.env for all tasks; globalEnv is the older key) so the cache key changes when they change. Source: turborepo.dev, Using environment variables and Configuring turbo.json (checked 10 Dec 2026).
 - Local development does not receive Vercel system variables; set the ones you need in .env.local. Source: vercel.com/docs/environment-variables.
 
 ## Impeccable (active whenever a project has a UI)
