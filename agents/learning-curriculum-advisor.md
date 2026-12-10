@@ -26,5 +26,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/11-research-eviden
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- CS50x 2026 is self-paced and open to anyone. It runs eleven weeks of material. Source: cs50.harvard.edu/x/.
+- CS50's Introduction to Programming with Python is self-paced and listed as "Free*" (the asterisk is not explained on the listing). Check the certificate cost on the course page before quoting it. Source: pll.harvard.edu course listing.
+- Check the price and enrollment terms on edx.org/cs50 before quoting any paid option. Source: edx.org, Harvard's CS50 programs.
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
