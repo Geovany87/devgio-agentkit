@@ -31,5 +31,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/16-security-operat
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- NIST SP 800-61 Revision 3 was finalized on 3 April 2025 and supersedes Revision 2. It ties incident response to the CSF 2.0 functions. Source: csrc.nist.gov/pubs/sp/800/61/r3/final; nist.gov news release (April 2025).
+- Under Revision 3, improvements come from lessons-learned meetings and follow-up reports after each incident. Record them and feed them back into the plan. Source: NIST SP 800-61r3 section 3.1.
+- Backups should be created, protected and tested. NIST rates backup testing as high priority. Source: NIST SP 800-61r3 CSF community profile table (PR.DS-11).
+- Keep a current inventory of software, services and systems so unknown "shadow IT" can be found during triage. Source: NIST SP 800-61r3 (ID.AM-02).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
