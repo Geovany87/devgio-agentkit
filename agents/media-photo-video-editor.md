@@ -27,5 +27,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/04-ads-print-short
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- [UNVERIFIED] Commands for FFmpeg and ImageMagick were found only in community cheatsheets. Check every command against the official ffmpeg.org and imagemagick.org documentation before you use it for a client.
+- Re-encode for the web when a format or codec is wrong; a stream copy (-c copy) keeps the original quality but cannot change the codec. Source: community FFmpeg cheatsheet (secondary, wiki.nikhil.io); verify on ffmpeg.org.
+- Compress images and video to the size the page actually displays. Verify the result on the target screen size before handoff. Source: DevGio kit media reference.
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
