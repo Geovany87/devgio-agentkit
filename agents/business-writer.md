@@ -27,5 +27,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/18-professional-wr
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- The Plain Writing Act of 2010 (P.L. 111-274) requires federal agencies to write clearly for the public. Its plain-language guidance is a good standard for bios and proposals. Source: digital.gov, Requirements for plain writing and An introduction to plain language.
+- Write for understanding: the reader should find the main point quickly and act on it. Source: digital.gov plain-language guide series (adapted from plainlanguage.gov).
+- Every fact in a bio, resume or proposal must come from the person or the project. Mark any missing fact as a question, not an invented claim. Source: DevGio kit rule for professional writing (references/18-professional-writing.md).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
