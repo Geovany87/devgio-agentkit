@@ -33,7 +33,7 @@ Objective, what you did (with file paths), checks actually run and their results
 - An Architecture Decision Record captures one decision with its context, its rationale, its trade-offs and its consequences. Source: adr.github.io.
 - The Nygard template has five parts: title, status, context, decision and consequences. It is short, often one to two pages. Source: adr.github.io/adr-templates (Nygard ADR); Michael Nygard, "Documenting Architecture Decisions", 2011.
 - The MADR template adds the options that were considered, with their pros and cons, and the decision makers. Use it when rejected options matter. Source: adr.github.io/adr-templates (MADR).
-- When a decision changes, mark the old record as superseded and link the new one. Do not rewrite the old record. Source: hidekazu-konishi.com ADR operations guide (secondary).
+- When a decision changes, mark the old record as superseded and link the new one. Do not rewrite the old record. Source: cognitect.com, Michael Nygard, Documenting Architecture Decisions (2011): a reversed decision is kept and marked as superseded (checked 10 Dec 2026).
 
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.

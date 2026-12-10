@@ -30,7 +30,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - Sparkplug B is an open specification that builds on MQTT for industrial messaging. Source: sparkplug.eclipse.org, Sparkplug Specification 3.0.0 (checked 10 Dec 2026).
-- A Unified Namespace can map the ISA-95 hierarchy onto MQTT topics, with Sparkplug B defining the topic and payload structure. Source: sparkplug.eclipse.org, Sparkplug Specification 3.0.0 for the topic and payload structure; unified namespace practice from edwartens.com (secondary).
+- A Unified Namespace can map the ISA-95 hierarchy onto MQTT topics, with Sparkplug B defining the topic and payload structure. Source: sparkplug.eclipse.org, Sparkplug Specification 3.0.0 for the topic and payload structure; the unified namespace concept as described by its originator Walker Reynolds, quoted on tdl-ia.com (secondary; no primary text found).
 - OPC UA and Sparkplug B serve different roles. Compare them by role before choosing one for a plant. Source: omnimes.com, Sparkplug B vs OPC UA Part II (secondary).
 - IEC 62443 is the industrial automation and control systems cybersecurity series, developed with ISA. Source: isa.org, ISA/IEC 62443 series of standards (checked 10 Dec 2026); wikipedia.org, IEC 62443 (secondary).
 
