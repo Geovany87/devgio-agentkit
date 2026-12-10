@@ -530,6 +530,14 @@ Read `{REF}17-ai-assurance.md` and `{REF}06-security-mcp-supply-chain.md`.
 ]
 
 
+IMPECCABLE_RULE = """## Impeccable (always on for web design and web development)
+Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished."""
+WEB_IMPECCABLE = {"ux-ui-product-designer", "mern-systems-architect", "frontend-a11y-verifier", "cinematic-3d-web-engineer"}
+for _a in AGENTS:
+    if _a["name"] in WEB_IMPECCABLE:
+        _a["body"] = _a["body"].rstrip() + "\n\n" + IMPECCABLE_RULE
+
+
 def proactive(desc: str) -> str:
     """Mark the trigger clause so Claude delegates without being asked."""
     if "proactively" in desc:
