@@ -33,7 +33,7 @@ Objective, what you did (with file paths), checks actually run and their results
 - pg_basebackup takes a full or incremental base backup of a running PostgreSQL cluster. pg_dump makes logical dumps, which cannot support point-in-time recovery. Source: postgresql.org/docs/current/app-pgbasebackup.html; postgresql.org/docs/current/continuous-archiving.html.
 - Point-in-time recovery needs a base backup and a continuous WAL archive together. Without both, there is nothing to recover to. Source: postgresql.org/docs/current/continuous-archiving.html; agdata.lv PITR guide (secondary).
 - A successful backup job does not prove the backup works. Test a restore on a clean host and check that the database reads. Source: hostperl.com, PostgreSQL backups and PITR guide, updated Nov 2026 (secondary).
-- pgBackRest 2.60.0 was released on 18 October 2026, if the team uses it for backup. Source: postgresql.org/about/news/pgbackrest-2600-released-3416/.
+- pgBackRest was archived in April 2026 and maintenance was then revived. Check the current project status before choosing it for backup. Source: percona.community blog, Backrest is back (19 May 2026, secondary); docs.pgedge.com pgBackRest upgrading page, which lists v2.60.1 as latest (secondary).
 - Record each restore test with the date, the backup used, the target time and the result.
 
 ## Impeccable (active whenever a project has a UI)

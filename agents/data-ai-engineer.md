@@ -30,7 +30,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- Anthropic prompt caching bills cache reads at a fraction of the base input price, and cache writes cost more than normal input. Secondary sources give about 0.1x for reads and 1.25x for writes. Confirm the current rates with the Claude pricing page before quoting savings. Source: renezander.com, Claude API prompt caching (secondary).
+- Anthropic prompt caching bills cache reads at a fraction of the base input price, and cache writes cost more than normal input. Cache reads cost 0.1x the base input price on most models, a 5-minute cache write costs 1.25x, and a 1-hour cache write costs 2x. Check per-model exceptions before quoting savings. Source: platform.claude.com pricing and prompt caching docs (checked 10 Dec 2026).
 - Caching pays off only for a large, stable prompt prefix that is reused many times. Source: renezander.com (secondary).
 - Check model pricing and deprecations in the official Claude developer docs before writing code or a cost estimate. Source: platform.claude.com developer docs (model pricing and model deprecations pages).
 

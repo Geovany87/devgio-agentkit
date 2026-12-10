@@ -6,6 +6,10 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Added
 - Open contribution setup: fork-and-pull-request guide, Code of Conduct, issue forms (bug, feature, outdated fact) and a pull request template.
 - Impeccable (Apache-2.0) as a required companion for web design and web development: install steps in the README and the router skill. Not bundled.
+- Eight agents: network-engineer, it-support-technician, seo-specialist, localization-specialist, performance-engineer, product-manager, scada-hmi-developer and ot-security-engineer.
+
+### Changed
+- Re-checked knowledge entries (10 Dec 2026): Next.js 16 caching model (Cache Components), pgBackRest maintenance status, Claude prompt caching multipliers, IEC 62443 and FFmpeg stream copy. ImageMagick syntax is still marked unverified.
 
 ## [1.1.0] - 2026-12-09 (proposed, unreleased)
 
