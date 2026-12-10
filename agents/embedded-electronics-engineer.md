@@ -28,5 +28,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/05-industrial-embe
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- ESP-IDF OTA supports an anti-rollback scheme. Each firmware carries a security version, and once the eFuse bit that stores it is programmed, it cannot go back to 0. Check the version before you flash. Source: docs.espressif.com, ESP-IDF OTA Updates (v6.1.1 guide).
+- Zephyr's OTA guide says firmware binaries should be cryptographically signed and verified before an upgrade. Source: docs.zephyrproject.org, Over-the-Air Update.
+- Espressif's product security guide warns that OTA traffic can be intercepted or changed. Use secure boot and verified images. Source: docs.espressif.com/projects/esp-product-security, Security Implementation Guide.
+- Burning an eFuse cannot be undone. Confirm the plan with the owner before any irreversible step. Source: ESP-IDF OTA guide (above).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
