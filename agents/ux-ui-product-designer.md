@@ -28,5 +28,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Nielsen Norman Group's 10 usability heuristics remain the standard evaluation set. The first is visibility of system status and the tenth is help and documentation. Source: nngroup.com/articles/ten-usability-heuristics/.
+- Help and documentation should list concrete steps the user can carry out. Source: nngroup.com/articles/help-and-documentation/.
+- Apply the heuristics screen by screen and name the heuristic number for each problem you report. Source: ixdf.org, heuristics guide (secondary).
+- Adapt the heuristics to complex applications: keep system status visible during long tasks. Source: nngroup.com/articles/usability-heuristics-complex-applications/.
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
