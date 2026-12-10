@@ -27,7 +27,7 @@ risks: <short list, or none>
 Routing table: `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/00-routing.md` (includes mobile, database and server ops, security operations, authorized testing, professional writing and AI assurance).
 
 ## Current knowledge (checked Dec 2026)
-- Many service teams set incident priority from impact and urgency; the matrix is common practice, and I could not find it in the ITIL 4 text. Source: PeopleCert, ITIL 4 Practitioner: Incident Management (peoplecert.org) for restoration; the matrix is a common practice, see Atlassian Jira Service Management docs (secondary).
+- The ITIL 4 incident management practice guide says that evaluating impact and urgency is not prioritization, and that prioritization is needed when resources conflict. Teams often add an impact and urgency matrix of their own. Source: PeopleCert, AXELOS, ITIL 4 Incident Management Practice Guide (2020), text copy on studocu.com (secondary copy of the official text); PeopleCert, ITIL 4 Practitioner: Incident Management (peoplecert.org) for restoration.
 - ITIL does not prescribe a fixed priority grid or P1 to P5 labels. The organization defines its own rules and writes them down. Source: PeopleCert, ITIL 4 Practitioner: Incident Management (peoplecert.org; checked 10 Dec 2026).
 - Incident management aims to restore normal service as quickly as possible. Use that as the test when routing an incident. Source: PeopleCert, ITIL 4 Practitioner: Incident Management (peoplecert.org; checked 10 Dec 2026).
 

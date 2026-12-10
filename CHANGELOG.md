@@ -13,6 +13,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Knowledge citations replaced with primary sources where confirmed (10 Dec 2026): ESLint v9 flat config default, Sparkplug 3.0.0 specification, Zephyr MCUmgr and OTA pages, PostgreSQL continuous archiving, Expo docs, Plain Writing Act (Public Law 111-274), NIST CSWP 29 for PR.DS-11, Nygard 2011 on superseded ADRs, and the 1959 and 1962 PERT papers.
 - Zephyr MCUboot signing and ImageMagick options (-resize, -quality, -strip) marked verified; CAN-SPAM penalty and 10-business-day opt-out added with a check date.
 - Still unverified or secondary: ITIL impact and urgency matrix, unified namespace (vendor article quoting its originator), and the DIA rule on relative wording.
+- ITIL: the impact and urgency matrix is no longer stated as ITIL text. The ITIL 4 incident management practice guide (2020) says evaluating impact and urgency is not prioritization; the matrix is labelled as common team practice (secondary copy).
+- DIA: the rule on relative wording is attributed to a 2021 Army University Press report on DIA's application of ICD 203; DIA's own text was not found.
 
 ## [1.1.0] - 2026-12-09 (proposed, unreleased)
 

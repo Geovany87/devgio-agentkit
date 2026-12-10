@@ -29,7 +29,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - ICD 203 sets five analytic standards: objectivity, independence of political considerations, timeliness, use of all available sources, and expression of uncertainty behind judgments. Source: ODNI ICD 203 PDF (archive.dni.gov, checked 10 Dec 2026); intelligence.gov, Objectivity.
-- Agencies apply ICD 203 strictly. DIA, for example, bans relative assessments such as "increases the risk of". Source: Army University Press, Analytic Tradecraft Standards (2021, secondary).
+- Agencies apply ICD 203 strictly. A 2021 Army University Press article reports that DIA bans relative assessments such as "increases the risk of". Source: Army University Press, Analytic Tradecraft Standards (2021), which reports the application of ICD 203 by DIA. The DIA text itself was not found, so this is a secondary report.
 - State each judgment with a confidence level and say what it rests on. Confirm the exact confidence and likelihood wording in the ICD 203 PDF before quoting it.
 
 ## Impeccable (active whenever a project has a UI)
