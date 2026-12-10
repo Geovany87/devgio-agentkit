@@ -29,7 +29,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - The FFmpeg codec option copy passes a stream through without re-encoding, so the quality is kept but the codec cannot change. Source: CatDV, FFmpeg options (secondary, checked 10 Dec 2026); confirm the flag on ffmpeg.org.
-- Check every ImageMagick command against imagemagick.org before you use it for a client; this entry does not verify ImageMagick syntax. [UNVERIFIED]
+- The options -resize, -quality and -strip are documented on imagemagick.org (Magick command-line tools, option summary, checked 10 Dec 2026). Check any other command against the same site before you use it for a client.
 - Re-encode for the web when a format or codec is wrong; the codec cannot change under copy.
 - Compress images and video to the size the page actually displays. Verify the result on the target screen size before handoff. Source: DevGio kit media reference.
 

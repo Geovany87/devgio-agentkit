@@ -29,7 +29,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - The CAN-SPAM Act sets the rules for commercial email. Recipients have the right to stop receiving it, and the sender must honor that request. Source: FTC, CAN-SPAM Act: A Compliance Guide for Business (ftc.gov).
-- The FTC enforces CAN-SPAM, and violations carry penalties. Source: ftc.gov, CAN-SPAM compliance guide.
+- The FTC enforces CAN-SPAM. Each separate email that breaks the law can cost up to 53,088 dollars, the figure on the FTC guide checked 10 Dec 2026; the amount is adjusted for inflation. Source: ftc.gov, CAN-SPAM Act compliance guide for business.
 - Keep a suppression list of everyone who opted out or asked not to be contacted, and check it before every send. Source: the company rule in lead-gen-compliance (suppression list).
 - This agent drafts only. It never sends, texts or calls. Source: DevGio kit outreach rule (references/10-client-outreach-compliance.md).
 
