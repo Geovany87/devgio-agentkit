@@ -28,3 +28,6 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web
 
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
+
+## Impeccable (active whenever a project has a UI)
+If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.

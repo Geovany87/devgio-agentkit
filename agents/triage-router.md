@@ -25,3 +25,6 @@ references: <reference files to load, or none>
 risks: <short list, or none>
 ```
 Routing table: `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/00-routing.md` (includes mobile, database and server ops, security operations, authorized testing, professional writing and AI assurance).
+
+## Impeccable (active whenever a project has a UI)
+If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.

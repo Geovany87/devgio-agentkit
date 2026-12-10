@@ -536,9 +536,13 @@ WEB_IMPECCABLE = {
     "ux-ui-product-designer", "mern-systems-architect", "frontend-a11y-verifier", "cinematic-3d-web-engineer",
     "mobile-app-engineer", "qa-release-verifier", "code-quality-reviewer", "studio-director-orchestrator",
 }
+IMPECCABLE_PROJECT_RULE = """## Impeccable (active whenever a project has a UI)
+If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished."""
 for _a in AGENTS:
     if _a["name"] in WEB_IMPECCABLE:
         _a["body"] = _a["body"].rstrip() + "\n\n" + IMPECCABLE_RULE
+    else:
+        _a["body"] = _a["body"].rstrip() + "\n\n" + IMPECCABLE_PROJECT_RULE
 
 
 def proactive(desc: str) -> str:
