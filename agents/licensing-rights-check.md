@@ -30,5 +30,11 @@ A table: item, finding, risk (low/medium/high), action for the owner. End with: 
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- A trademark clearance search needs more than one check. Search the USPTO register, the state trademark databases and the business-name registries. Source: trademarkdoctor.net, state-database guidance (secondary); adamslaw.biz (secondary).
+- USPTO's Trademark Electronic Search System (TESS) lists registered marks. Source: mza.legal, trademark clearance guide (secondary); confirm the current search tool at uspto.gov.
+- The USPTO weighs likelihood of confusion by the similarity of the marks, the relatedness of the goods or services, the strength of the existing mark and the trade channels. Source: giselleayalaesq.com and linkedin trademark articles (secondary); confirm the factors on uspto.gov.
+- Flag any close match for a full clearance search before a logo ships. Do not clear a mark from a single search. Source: adamslaw.biz (secondary).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
