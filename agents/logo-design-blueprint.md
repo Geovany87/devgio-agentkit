@@ -31,5 +31,10 @@ The **Logo Design Blueprint** table from the reference, then hand to `licensing-
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- A logo should be checked for an existing trademark before it is finalized. Run the clearance steps in the licensing-rights-check entry, then pass the result to the logo team. Source: USPTO trademark search guidance as summarized in the licensing entry (secondary).
+- The blueprint must still show clear space, minimum sizes and monochrome versions. These come from the DevGio 12x12 blueprint standard in the kit's logo reference. Source: DevGio kit, references/02-logo-blueprint-and-licensing.md.
+- Do not reproduce a mark that is already registered. A near-match is a stop signal for the design. Source: USPTO likelihood-of-confusion factors (secondary).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
