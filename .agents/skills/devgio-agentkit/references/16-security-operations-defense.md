@@ -38,7 +38,7 @@ Use NIST CSF 2.0 to organize outcomes and ASVS 5.0 for testable app checks.
 1. Every alert lands in one queue with an owner, a severity and a linked runbook.
 2. Triage: confirm the asset is ours, check related logins and changes, decide true or false positive, record why.
 3. Escalate a confirmed true positive to an incident (below). Review false positives monthly and tune the rule.
-4. Map detections to MITRE ATT&CK techniques for coverage gaps. ATT&CK v20.1 exists; its release date is CONFLICT/UNVERIFIED (the only date shown is the v20 date).
+4. Map detections to MITRE ATT&CK techniques for coverage gaps. ATT&CK v20.1 was published 2026-11-05 (GitHub release); v20 started 2026-10-13.
 5. Validate a detection with harmless test events or a scoped purple-team exercise, never against live third-party targets.
 
 ## Endpoint defense
@@ -104,7 +104,7 @@ Testing without written authorization can create criminal and civil liability, a
 - Node.js December 2026 security releases, https://nodejs.org/en/blog/vulnerability/december-2026-security-releases (2026-12-09) [V2]
 - OpenSSF Scorecard v5.7.0, https://github.com/ossf/scorecard/releases/tag/v5.7.0 (2026-11-19) [V2]
 - NIST IR 8547, https://csrc.nist.gov/pubs/ir/8547/final (final 2026-10-27) [V1]
-- MITRE ATT&CK updates, https://attack.mitre.org/resources/updates/ (v20 on 2026-10-13; v20.1 date CONFLICT/UNVERIFIED)
+- MITRE ATT&CK updates, https://attack.mitre.org/resources/updates/ (v20 started 2026-10-13; v20.1 published 2026-11-05 per the GitHub release)
 - NIST SP 800-61r3, https://csrc.nist.gov/pubs/sp/800/61/r3/final (2025-04-03; per v0.6.0 register, not re-checked 2026-12-09)
 - NIST CSF 2.0, https://www.nist.gov/cyberframework (2024-02-26; per v0.6.0 register, not re-checked 2026-12-09)
 - OWASP ASVS 5.0, https://asvs.owasp.org/ (2025-05-30; per v0.6.0 register, not re-checked 2026-12-09)
