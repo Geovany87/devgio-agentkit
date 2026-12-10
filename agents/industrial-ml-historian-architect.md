@@ -28,5 +28,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/05-industrial-embe
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Sparkplug B is an open specification that builds on MQTT for industrial messaging. Source: mqttfy.com, MQTT Sparkplug B (secondary).
+- A Unified Namespace can map the ISA-95 hierarchy onto MQTT topics, with Sparkplug B defining the topic and payload structure. Source: connectmq.com, Sparkplug B and Unified Namespace (secondary).
+- OPC UA and Sparkplug B serve different roles. Compare them by role before choosing one for a plant. Source: omnimes.com, Sparkplug B vs OPC UA Part II (secondary).
+- [UNVERIFIED] IEC 62443 is the industrial cybersecurity standard for these systems. The search did not return an official IEC source, so confirm it on iec.ch before citing.
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
