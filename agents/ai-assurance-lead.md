@@ -28,5 +28,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/17-ai-assurance.md
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- NIST AI 600-1, the Generative AI Profile of the AI Risk Management Framework, was published in July 2024. It maps the framework's four functions onto twelve risks specific to or amplified by generative AI. Source: nist.gov AI 600-1; secondary summary at systemprompt.io/guides/ai-risk-management. Verify the text on nist.gov before citing it.
+- The profile lists more than 200 suggested actions. Use them as a checklist when building the AI inventory and threat model. Source: runelab.ai course summary (secondary).
+- Record for every AI system: owner, purpose, data used, tools it can call, evaluation results and the person who approved release. Source: NIST AI RMF structure, as above.
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
