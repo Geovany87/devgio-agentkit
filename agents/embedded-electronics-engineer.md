@@ -30,7 +30,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - ESP-IDF OTA supports an anti-rollback scheme. Each firmware carries a security version, and once the eFuse bit that stores it is programmed, it cannot go back to 0. Check the version before you flash. Source: docs.espressif.com, ESP-IDF OTA Updates (v6.1.1 guide).
-- The Zephyr build system signs application binaries for the MCUboot bootloader with imgtool, through west sign. Checked 10 Dec 2026 on the Zephyr docs; confirm the exact command for your board before you flash. Source: zephyr-docs.listenai.com SMP server sample (secondary).
+- The Zephyr build system signs application binaries for the MCUboot bootloader with imgtool, through west sign. Checked 10 Dec 2026 on the Zephyr docs; confirm the exact command for your board before you flash. Source: docs.zephyrproject.org, OTA update and MCUmgr SMP server pages (checked 10 Dec 2026).
 - Espressif's product security guide warns that OTA traffic can be intercepted or changed. Use secure boot and verified images. Source: docs.espressif.com/projects/esp-product-security, Security Implementation Guide.
 - Burning an eFuse cannot be undone. Confirm the plan with the owner before any irreversible step. Source: ESP-IDF OTA guide (above).
 

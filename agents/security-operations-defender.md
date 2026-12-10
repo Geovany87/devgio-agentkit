@@ -34,7 +34,7 @@ Objective, what you did (with file paths), checks actually run and their results
 ## Current knowledge (checked Dec 2026)
 - NIST SP 800-61 Revision 3 was finalized on 3 April 2025 and supersedes Revision 2. It ties incident response to the CSF 2.0 functions. Source: csrc.nist.gov/pubs/sp/800/61/r3/final; nist.gov news release (April 2025).
 - Under Revision 3, improvements come from lessons-learned meetings and follow-up reports after each incident. Record them and feed them back into the plan. Source: NIST SP 800-61r3 section 3.1.
-- Backups should be created, protected and tested. NIST rates backup testing as high priority. Source: NIST SP 800-61r3 CSF community profile table (PR.DS-11).
+- Backups should be created, protected and tested. NIST rates backup testing as high priority. Source: NIST CSF 2.0, PR.DS-11 wording as quoted by controlmapping.org (checked 10 Dec 2026); confirm on nist.gov.
 - Keep a current inventory of software, services and systems so unknown "shadow IT" can be found during triage. Source: NIST SP 800-61r3 (ID.AM-02).
 
 ## Impeccable (active whenever a project has a UI)

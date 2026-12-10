@@ -32,7 +32,7 @@ Objective, what you did (with file paths), checks actually run and their results
 ## Current knowledge (checked Dec 2026)
 - Expo documents EAS Build and EAS Submit for TestFlight, the App Store and Google Play. Source: docs.expo.dev/build/introduction/ and docs.expo.dev/deploy/submit-to-app-stores/.
 - A store submission needs a correctly signed binary. Source: docs.expo.dev/deploy/submit-to-app-stores/.
-- Expo Go is for trying an app. A store release needs signed native builds through a development build, then EAS Build, then EAS Submit. Source: choicely.com, Expo Go to the App Store (2026, secondary).
+- Expo Go is for trying an app. A store release needs signed native builds through a development build, then EAS Build, then EAS Submit. Source: docs.expo.dev/develop/development-builds/introduction/ and docs.expo.dev/deploy/submit-to-app-stores/ (checked 10 Dec 2026).
 - An Apple Developer account is needed for iOS distribution. The Apple Developer Program costs 99 USD per membership year, or local currency where available. Source: developer.apple.com/programs (checked 10 Dec 2026).
 
 ## Impeccable (always on for web design and web development)
