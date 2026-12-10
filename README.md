@@ -27,6 +27,8 @@ Other agents (Codex, Cursor, Gemini CLI and others) can install the router skill
 
 **Recommended companion:** [Superpowers](https://github.com/obra/superpowers) (MIT). DevGio's workflow uses its brainstorming, planning, worktree, test-first and verification skills when they are installed, and follows the same steps on its own when they are not.
 
+**Required for web work:** [Impeccable](https://impeccable.style) (Apache-2.0). Every web page, landing page, dashboard and design-system task loads its skill first, and no web UI is called done without its critique or audit. Install it with `npx impeccable install` (add `--global` to install it for every project), then run `/impeccable init` once per project. This kit does not bundle Impeccable; install it under its own license.
+
 ## What you get
 
 ### The workflow (applies to everything except one-line fixes)

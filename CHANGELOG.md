@@ -5,6 +5,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ## [Unreleased]
 ### Added
 - Open contribution setup: fork-and-pull-request guide, Code of Conduct, issue forms (bug, feature, outdated fact) and a pull request template.
+- Impeccable (Apache-2.0) as a required companion for web design and web development: install steps in the README and the router skill. Not bundled.
 
 ## [1.1.0] - 2026-12-09 (proposed, unreleased)
 

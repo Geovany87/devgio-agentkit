@@ -31,6 +31,8 @@ Raise one level when the work touches auth, payments, personal data, secrets, li
 
 If the Superpowers plugin is installed, use its skills for these steps (`brainstorming`, `writing-plans`, `using-git-worktrees`, `test-driven-development`, `verification-before-completion`). The rules above still apply.
 
+If the `impeccable` skill is not installed, say so and stop before calling any web UI finished (install with `npx impeccable install`).
+
 ## 3. Mandatory deliverables
 - **Logos and brand marks:** always the Logo Design Blueprint table (12 x 12 grid, clear space, minimum sizes, color tokens with contrast, monochrome versions, exports) **and** the Licensing and Rights Check. Agents: `logo-design-blueprint` then `licensing-rights-check`.
 - **Quotes:** always both Puerto Rico and US mainland rate tiers, labor separate from pass-through costs, and Essential / Recommended / Comprehensive options. Agent: `project-pricing-quoter`.
