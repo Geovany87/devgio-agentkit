@@ -29,5 +29,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/14-mobile-apps.md`
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Expo documents EAS Build and EAS Submit for TestFlight, the App Store and Google Play. Source: docs.expo.dev/build/introduction/ and docs.expo.dev/deploy/submit-to-app-stores/.
+- A store submission needs a correctly signed binary. Source: docs.expo.dev/deploy/submit-to-app-stores/.
+- Expo Go is for trying an app. A store release needs signed native builds through a development build, then EAS Build, then EAS Submit. Source: choicely.com, Expo Go to the App Store (2026, secondary).
+- An Apple Developer account is needed for iOS distribution. A secondary guide lists a $99 yearly fee; confirm the current price on Apple's site before quoting it. Source: levi9 Expo deployment guide (secondary).
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
