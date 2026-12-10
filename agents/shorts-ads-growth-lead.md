@@ -27,5 +27,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/04-ads-print-short
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- The working size for a YouTube Short is 1080 x 1920 px in 9:16 vertical. Google's ads guidance also recommends 9:16. Source: zeely.ai YouTube safe zones (2026, secondary); exemplary.ai YouTube Shorts size (2026, secondary).
+- YouTube publishes no official safe-zone margins for organic Shorts. Measured guides give margins, such as 234 px top and 366 px bottom on 1080 x 1920. Label these as measured estimates, not platform rules. Source: fooh.com, measured on an iPhone 17 Pro in October 2026 (secondary).
+- Shorts run up to 3 minutes, and uploads are capped at 1080p. Source: prismposter.com, checked September 2026 (secondary); confirm on support.google.com/youtube.
+- Shorts thumbnails by verified creators are recommended at 2160 x 3840 in 9:16. Source: zeely.ai citing YouTube Help (secondary).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
