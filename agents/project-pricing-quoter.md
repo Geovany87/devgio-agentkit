@@ -31,5 +31,10 @@ Quote table per option, estimate math, assumptions, validity date. Flag that it 
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- The PERT three-point estimate is E = (O + 4M + P) / 6, where O is optimistic, M is most likely and P is pessimistic. Source: projectmanagement.com, 3-Points Estimating (secondary); 4pmti.com, PERT formula (secondary).
+- Gather the three estimates from the person who will do the work. Source: invensislearning.com, Three-point estimating (secondary).
+- Worked example: O 8 h, M 14 h and P 30 h give (8 + 56 + 30) / 6 = 15.67 h. Source: 4pmti.com (secondary).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
