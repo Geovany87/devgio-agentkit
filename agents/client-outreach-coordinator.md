@@ -27,5 +27,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/10-client-outreach
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- The CAN-SPAM Act sets the rules for commercial email. Recipients have the right to stop receiving it, and the sender must honor that request. Source: FTC, CAN-SPAM Act: A Compliance Guide for Business (ftc.gov).
+- The FTC enforces CAN-SPAM, and violations carry penalties. Source: ftc.gov, CAN-SPAM compliance guide.
+- Keep a suppression list of everyone who opted out or asked not to be contacted, and check it before every send. Source: the company rule in lead-gen-compliance (suppression list).
+- This agent drafts only. It never sends, texts or calls. Source: DevGio kit outreach rule (references/10-client-outreach-compliance.md).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
