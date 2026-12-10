@@ -80,3 +80,8 @@ Fill-in templates live in `assets/templates/` (one level of folders): `project/`
 
 ## 6. Report back
 Every result ends with: what changed (paths), checks run with results, what was not verified, risks, and the next decision for the user.
+
+## Current knowledge (checked Dec 2026)
+- Agent Skills format: SKILL.md needs a `name` (lowercase letters, numbers and hyphens, up to 64 characters, matching the folder name) and a `description` (1 to 1,024 characters, saying what the skill does and when to use it). Source: agentskills.io/specification.
+- Put specific keywords in the description, because agents decide whether to load a skill from the description alone. Source: agentskills.io/skill-creation/optimizing-descriptions.
+- Keep detail in references/ and assets/, and load them only when the task needs them. Source: agentskills.io/home.
