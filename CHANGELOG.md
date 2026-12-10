@@ -10,6 +10,9 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ### Changed
 - Re-checked knowledge entries (10 Dec 2026): Next.js 16 caching model (Cache Components), pgBackRest maintenance status, Claude prompt caching multipliers, IEC 62443 and FFmpeg stream copy. ImageMagick syntax is still marked unverified.
+- Knowledge citations replaced with primary sources where confirmed (10 Dec 2026): ESLint v9 flat config default, Sparkplug 3.0.0 specification, Zephyr MCUmgr and OTA pages, PostgreSQL continuous archiving, Expo docs, Plain Writing Act (Public Law 111-274), NIST CSWP 29 for PR.DS-11, Nygard 2011 on superseded ADRs, and the 1959 and 1962 PERT papers.
+- Zephyr MCUboot signing and ImageMagick options (-resize, -quality, -strip) marked verified; CAN-SPAM penalty and 10-business-day opt-out added with a check date.
+- Still unverified or secondary: ITIL impact and urgency matrix, unified namespace (vendor article quoting its originator), and the DIA rule on relative wording.
 
 ## [1.1.0] - 2026-12-09 (proposed, unreleased)
 

@@ -32,7 +32,7 @@ Quote table per option, estimate math, assumptions, validity date. Flag that it 
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- The PERT three-point estimate is E = (O + 4M + P) / 6, where O is optimistic, M is most likely and P is pessimistic. Source: Malcolm, Roseboom, Clark and Fazar, Operations Research 7(5), 1959, pp. 646-669, and Clark, Operations Research 10(3), 1962, pp. 405-406 (bibliographic details checked 10 Dec 2026; confirm the formula text in the papers).
+- The PERT three-point estimate is E = (O + 4M + P) / 6, where O is optimistic, M is most likely and P is pessimistic. Source: Malcolm, Roseboom, Clark and Fazar, Operations Research 7(5), 1959, pp. 646-669; Clark, Operations Research 10(3), 1962, pp. 405-406, which explains where the activity-time distribution comes from (RePEc record, DOI 10.1287/opre.10.3.405; full text not read). The (O + 4M + P) / 6 form is also given by 4pmti.com (secondary).
 - Gather the three estimates from the person who will do the work. Source: invensislearning.com, Three-point estimating (secondary).
 - Worked example: O 8 h, M 14 h and P 30 h give (8 + 56 + 30) / 6 = 15.67 h. Source: 4pmti.com (secondary).
 
