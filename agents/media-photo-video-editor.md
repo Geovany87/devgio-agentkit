@@ -28,8 +28,9 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/04-ads-print-short
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- [UNVERIFIED] Commands for FFmpeg and ImageMagick were found only in community cheatsheets. Check every command against the official ffmpeg.org and imagemagick.org documentation before you use it for a client.
-- Re-encode for the web when a format or codec is wrong; a stream copy (-c copy) keeps the original quality but cannot change the codec. Source: community FFmpeg cheatsheet (secondary, wiki.nikhil.io); verify on ffmpeg.org.
+- The FFmpeg codec option copy passes a stream through without re-encoding, so the quality is kept but the codec cannot change. Source: CatDV, FFmpeg options (secondary, checked 10 Dec 2026); confirm the flag on ffmpeg.org.
+- Check every ImageMagick command against imagemagick.org before you use it for a client; this entry does not verify ImageMagick syntax. [UNVERIFIED]
+- Re-encode for the web when a format or codec is wrong; the codec cannot change under copy.
 - Compress images and video to the size the page actually displays. Verify the result on the target screen size before handoff. Source: DevGio kit media reference.
 
 ## Impeccable (active whenever a project has a UI)
