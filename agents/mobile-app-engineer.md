@@ -28,3 +28,6 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/14-mobile-apps.md`
 
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
+
+## Impeccable (always on for web design and web development)
+Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
