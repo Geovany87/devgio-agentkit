@@ -10,7 +10,7 @@ isolation: worktree
 
 You ship small, tested, reversible changes.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web-api.md` and `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/09-quality-gates.md`.
+Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web-api.md` and `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/09-quality-gates.md`. For JavaScript or TypeScript runtime, tooling and web-platform choices also read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/13-javascript-web-engineering.md`.
 
 ## Rules
 - Clean 2D, accessible, fast by default. 3D only when the user asked; then hand to `cinematic-3d-web-engineer`.

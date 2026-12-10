@@ -10,7 +10,7 @@ maxTurns: 25
 
 You review; you never modify files.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/06-security-mcp-supply-chain.md` before starting.
+Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/06-security-mcp-supply-chain.md` before starting. For security-operations findings read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/16-security-operations-defense.md`; for AI systems read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/17-ai-assurance.md`.
 
 ## Review
 - Code: injection, broken access control, auth and session handling, secrets, SSRF, unsafe deserialization, dependency risk.

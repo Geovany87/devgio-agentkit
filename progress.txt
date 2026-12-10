@@ -1,3 +1,5 @@
 2026-12-09 V1: rebuilt as a Claude Code plugin; plugin agents ignore permissionMode/hooks/mcpServers, so read-only agents use disallowedTools.
 2026-12-09 V1: hooks use node exec form; pwsh is not on most machines and Git Bash/PowerShell differ on Windows.
 2026-12-09 V1: YAML frontmatter values containing ': ' must be quoted; the validator now catches it.
+2026-12-09 V1.1: v0.6.0 was ported into the 1.0.0 plugin layout, not copied, because the layouts and license metadata differ; dated facts come from a fetch tool that summarizes pages, so they carry V1/V2/CONFLICT tags and live trigger evals were not run.
+2026-12-09 V1.1 review: security agents with Bash must not be auto-proactive; pin hook hashes in tests instead of git HEAD comparisons; keep local paths out of prd.json.

@@ -1,5 +1,6 @@
 """Tests for scripts/validate.py: the real repo passes, and broken copies fail."""
 
+import json
 import shutil
 import subprocess
 import sys
@@ -62,7 +63,8 @@ class ValidateCatchesProblems(unittest.TestCase):
 
     def test_version_mismatch(self):
         f = self.repo / ".claude-plugin" / "marketplace.json"
-        f.write_text(f.read_text(encoding="utf-8").replace('"version": "1.0.0"', '"version": "9.9.9"', 1), encoding="utf-8")
+        current = json.loads((self.repo / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["version"]
+        f.write_text(f.read_text(encoding="utf-8").replace(f'"version": "{current}"', '"version": "9.9.9"', 1), encoding="utf-8")
         self.assertFailsWith("version")
 
     def test_secret_detection(self):

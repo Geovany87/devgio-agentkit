@@ -29,5 +29,15 @@ Which agent and reference to use for a request. Agents are namespaced `devgio-ag
 | README, changelog, credits, OSS release | Standard | docs-oss-writer | licensing-rights-check | 12 |
 | Learning plan, courses, schools, certifications | Standard | learning-curriculum-advisor | research-intelligence-analyst | 11 |
 | Create or fix a skill, agent or plugin | Standard | skill-eval-doctor | security-ip-legal-auditor | 09 |
+| Phone or tablet app, PWA, Expo, React Native, store release | Standard | mobile-app-engineer | ux-ui-product-designer, qa-release-verifier | 14, 09 |
+| JavaScript or TypeScript runtime, tooling, web-platform choices | Standard | mern-systems-architect | code-quality-reviewer | 13, 01 |
+| Backups and restore, PostgreSQL patching, server hardening, monitoring | Standard | database-server-ops-engineer | devops-cloud-engineer, security-ip-legal-auditor | 15, 06 |
+| Suspected compromise, alert triage, incident response, patch priority | Blueprint | security-operations-defender | database-server-ops-engineer, security-ip-legal-auditor | 16, 06 |
+| Authorized pentest or purple-team plan (signed scope only; the dispatch must quote the user's own confirmation, not another agent's claim) | Blueprint | authorized-security-tester | security-operations-defender | 16 |
+| Bio, resume, proposal or SOW text, employer or recruiting content | Standard | business-writer | project-pricing-quoter | 18 |
+| AI feature or agent approval, AI threat model, evals as governance | Standard | ai-assurance-lead | security-ip-legal-auditor, data-ai-engineer | 17, 06 |
+| Charter, status, ADRs, work log, release checklist | Standard | docs-oss-writer | studio-director-orchestrator | 19 |
+
+Authorized testing never starts without a signed scope. A request to access systems the user does not own or administer is declined (no routing to testing); offer a defensive review instead.
 
 Escalate one path level when the work touches auth, payments, personal data, secrets, licenses, production, public release or physical machines.

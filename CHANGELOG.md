@@ -6,6 +6,31 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Added
 - Open contribution setup: fork-and-pull-request guide, Code of Conduct, issue forms (bug, feature, outdated fact) and a pull request template.
 
+## [1.1.0] - 2026-12-09 (proposed, unreleased)
+
+The version number is a proposal. The owner may change it before release.
+
+Content was rewritten and condensed from the owner's DevGio AgentKit v0.6.0 experimental package and ported into the 1.0.0 plugin layout. It was not copied over the plugin. This entry makes no claim about the size of that package.
+
+### Added
+- 6 agents: `mobile-app-engineer`, `database-server-ops-engineer`, `security-operations-defender`, `authorized-security-tester`, `business-writer` and `ai-assurance-lead`. `authorized-security-tester` plans and reports only: no shell, no exploit code, and it needs a signed scope. `business-writer` drafts only.
+- 7 router references: `13-javascript-web-engineering`, `14-mobile-apps`, `15-database-server-operations`, `16-security-operations-defense`, `17-ai-assurance`, `18-professional-writing` and `19-project-governance`.
+- Fill-in templates under `skills/devgio-agentkit/assets/templates/` in five folders: `project`, `business`, `legal`, `security` and `open-source`.
+- Dated research note `docs/research/2026-12-09-v1.1-dated-claims.md` and new rows in `docs/RESEARCH-LEDGER.md`.
+- `tests/test_v11_port.py`.
+- A section in `CREDITS.md` for the public sources cited by the new references.
+
+### Changed
+- Agents: 26 to 32. References: 13 to 20 (00 to 19). Tests: 75 in total (30 Python, 45 hook), up from 66.
+- Version in the manifests, README, AGENTS.md and docs set to 1.1.0.
+
+### Notes
+- Live trigger evals were not run for this version. The tests check structure and script behavior, not how well a model follows the skills.
+- Dated facts (release versions, advisories, standards) were checked on 2026-12-09 and carry confidence tags (V1, V2, V3, CONFLICT). The ATT&CK v20.1 date is marked CONFLICT. Re-check volatile facts before relying on them.
+- Not ported: ChatGPT distribution, skills already consolidated in 1.0.0, v0.6.0 overlay installers, and any third-party plugin or MCP install. Those stay owner decisions.
+- No third-party skill text is included. See `CREDITS.md`.
+- Legal and compliance content stays general information, not legal advice. Review with a licensed attorney in Puerto Rico or the relevant US state.
+
 ## [1.0.0] - 2026-12-09
 
 First public release, rebuilt as a Claude Code plugin and replacing the unpublished v0.4.0 and v0.5.0 drafts.

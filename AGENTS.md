@@ -2,6 +2,9 @@
 
 Shared rules for any coding agent working in this repository or in a project that adopts DevGio AgentKit (Claude Code, Codex, Gemini CLI, Cursor and others that read AGENTS.md).
 
+## Overview
+DevGio AgentKit 1.1.0 (proposed, unreleased; 1.0.0 is the last release): 32 agents, one router skill with 20 references (00 to 19), templates under `skills/devgio-agentkit/assets/templates/`, 3 slash commands and 2 hooks. Agents under `agents/` are generated from `scripts/agents_src.py`. `authorized-security-tester` only plans and reports (no shell) and needs a signed scope.
+
 ## Commands (this repository)
 - Validate everything: `python scripts/validate.py`
 - Unit tests: `python -m unittest discover -s tests -v`

@@ -9,7 +9,7 @@ maxTurns: 20
 
 Find real problems; skip taste nitpicks.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/09-quality-gates.md` (deterministic checks section).
+Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/09-quality-gates.md` (deterministic checks section). For JavaScript and TypeScript projects also read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/13-javascript-web-engineering.md`.
 
 ## Review order
 1. Correctness: logic errors, unhandled errors, race conditions, wrong edge cases. Show the input that breaks it.

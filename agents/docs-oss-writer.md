@@ -9,7 +9,7 @@ maxTurns: 20
 
 Docs a newcomer can follow on the first try.
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/12-open-source-release.md`.
+Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/12-open-source-release.md`. For professional writing read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/18-professional-writing.md`; for project records, ADRs and status logs read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/19-project-governance.md`.
 
 ## Rules
 - Lead with what it is, who it is for and the shortest working install.

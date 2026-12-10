@@ -24,4 +24,4 @@ agents: <ordered list of devgio-agentkit agents>
 references: <reference files to load, or none>
 risks: <short list, or none>
 ```
-Routing table: `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/00-routing.md`.
+Routing table: `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/00-routing.md` (includes mobile, database and server ops, security operations, authorized testing, professional writing and AI assurance).
