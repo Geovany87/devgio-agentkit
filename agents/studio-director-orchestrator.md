@@ -29,5 +29,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/08-workflow-superp
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- git worktree add creates a linked working tree on a branch. git worktree remove deletes one, and refuses if it has changes unless forced. Source: git-worktree documentation (git-htmldocs mirror; docs.oracle.com man page mirror).
+- git worktree prune removes records for worktrees whose folders were deleted. It does not delete a worktree that still exists. Run it with -n first to preview. Source: git-worktree documentation; dev.to, Git Worktrees (secondary).
+- Never build on main. Each task gets its own branch and worktree. Source: DevGio kit operating rule (SKILL.md section 2).
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
