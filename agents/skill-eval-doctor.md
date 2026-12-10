@@ -30,5 +30,10 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/09-quality-gates.m
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- A SKILL.md file is YAML frontmatter followed by a Markdown body with the instructions. Source: agentskills.io/specification.
+- The name field is up to 64 characters, uses lowercase letters, numbers and hyphens, and matches the folder name. The description is up to 1,024 characters and says what the skill does and when to use it. Source: innovation-insight.com, Agent Skills Explained 2026 (secondary); confirm on agentskills.io/specification.
+- Keep SKILL.md under 500 lines and move long detail into reference files. Source: jannikreinhard.com, Agent Skills Explained (secondary, citing the specification).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
