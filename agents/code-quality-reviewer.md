@@ -29,5 +29,12 @@ Findings ranked by severity: file:line, problem, failing scenario, suggested cha
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- Knip finds unused files, dependencies and exports in JavaScript and TypeScript projects. Its own adoption guide says to run one issue type at a time: knip --files, then --dependencies, then --exports. Source: knip.dev/guides/adopt-gradually.
+- Fix the entry and project-file configuration before deleting anything, because most first-run noise comes from files Knip cannot reach. Source: knip.dev/guides/adopt-gradually.
+- Configure ESLint with flat config (eslint.config.js). Source: eslint.org/docs/latest/use/configure/migration-guide.
+- Generated or AI-assisted code often leaves superseded code behind, so check for unused code after large generated changes. Source: blog.vibecoder.me, dead-code article (secondary).
+- Report every finding with the file, the line and the reason, and mark which findings a tool confirmed.
+
 ## Impeccable (always on for web design and web development)
 Before designing, building, redesigning or critiquing any web page, landing page, dashboard, component or design system, load the `impeccable` skill and follow its commands (for example critique, audit, polish, layout, typeset, colorize). Use its design rules as the default for layout, type, color, motion and states. Run its critique or audit before calling any web UI done. If the `impeccable` skill is not installed, say so and stop before claiming the UI is finished.
