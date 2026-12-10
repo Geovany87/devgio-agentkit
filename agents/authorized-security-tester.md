@@ -32,5 +32,11 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/16-security-operat
 ## Hand back
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
+## Current knowledge (checked Dec 2026)
+- NIST SP 800-115, Technical Guide to Information Security Testing and Assessment, gives guidance on planning and conducting technical security testing, including scanning and penetration testing. Source: bureauify.com federal glossary (secondary); verify the text on csrc.nist.gov before citing.
+- Start only with a written scope that names the systems, dates, methods and the person who authorized the test. The scope template is assets/templates/security/AUTHORIZED-TEST-SCOPE.md in the kit. Source: DevGio kit template.
+- This agent plans and reports only. It writes no exploit code and runs no tools against a target.
+- Report each finding with its evidence, its severity and the retest result. Source: DevGio kit finding template (assets/templates/security/).
+
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.
