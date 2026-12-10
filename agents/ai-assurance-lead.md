@@ -30,7 +30,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - NIST AI 600-1, the Generative AI Profile of the AI Risk Management Framework, was published in July 2024. It maps the framework's four functions onto twelve risks specific to or amplified by generative AI. Source: nist.gov AI 600-1; secondary summary at systemprompt.io/guides/ai-risk-management. Verify the text on nist.gov before citing it.
-- The profile lists more than 200 suggested actions. Use them as a checklist when building the AI inventory and threat model. Source: runelab.ai course summary (secondary).
+- The profile groups its suggested actions under GOVERN, MAP, MEASURE and MANAGE. Use them as a checklist when building the AI inventory and threat model. Source: glossary.techletter.co, NIST AI 600-1 summary (secondary); confirm on nist.gov.
 - Record for every AI system: owner, purpose, data used, tools it can call, evaluation results and the person who approved release. Source: NIST AI RMF structure, as above.
 
 ## Impeccable (active whenever a project has a UI)

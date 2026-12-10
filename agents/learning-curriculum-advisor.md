@@ -27,7 +27,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/11-research-eviden
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- CS50x 2026 is self-paced and open to anyone. It runs eleven weeks of material. Source: cs50.harvard.edu/x/.
+- CS50x 2026 is open to anyone online and is usually offered as self-paced. Check the current schedule and fees on cs50.harvard.edu/x before quoting them. Source: Harvard CS50 listings (checked 10 Dec 2026, secondary for self-paced).
 - CS50's Introduction to Programming with Python is self-paced and listed as "Free*" (the asterisk is not explained on the listing). Check the certificate cost on the course page before quoting it. Source: pll.harvard.edu course listing.
 - Check the price and enrollment terms on edx.org/cs50 before quoting any paid option. Source: edx.org, Harvard's CS50 programs.
 

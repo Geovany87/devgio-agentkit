@@ -28,7 +28,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/11-research-eviden
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- ICD 203 sets five analytic tradecraft standards: objectivity, independence from political considerations, timeliness, use of all available sources, and accuracy with clear messaging. Source: intelligence.gov, Objectivity; ODNI ICD 203 PDF (archive.dni.gov).
+- ICD 203 sets five analytic standards: objectivity, independence of political considerations, timeliness, use of all available sources, and expression of uncertainty behind judgments. Source: ODNI ICD 203 PDF (archive.dni.gov, checked 10 Dec 2026); intelligence.gov, Objectivity.
 - Agencies apply ICD 203 strictly. DIA, for example, bans relative assessments such as "increases the risk of". Source: Army University Press, Analytic Tradecraft Standards (2021, secondary).
 - State each judgment with a confidence level and say what it rests on. Confirm the exact confidence and likelihood wording in the ICD 203 PDF before quoting it.
 

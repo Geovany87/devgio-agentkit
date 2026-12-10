@@ -32,8 +32,8 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - A SKILL.md file is YAML frontmatter followed by a Markdown body with the instructions. Source: agentskills.io/specification.
-- The name field is up to 64 characters, uses lowercase letters, numbers and hyphens, and matches the folder name. The description is up to 1,024 characters and says what the skill does and when to use it. Source: innovation-insight.com, Agent Skills Explained 2026 (secondary); confirm on agentskills.io/specification.
-- Keep SKILL.md under 500 lines and move long detail into reference files. Source: jannikreinhard.com, Agent Skills Explained (secondary, citing the specification).
+- The description is 1 to 1,024 characters and says what the skill does and when to use it. Source: nxdevsolutions.com, Agent Skills SKILL.md guide (secondary); confirm the name rules and other limits on agentskills.io/specification.
+- Keep SKILL.md short and move long detail into reference files. Source: jannikreinhard.com, Agent Skills Explained (secondary); confirm the length guidance on agentskills.io.
 
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.

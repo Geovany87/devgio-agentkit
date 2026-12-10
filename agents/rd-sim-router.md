@@ -28,7 +28,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - Simulated Bifurcation (SB) is a classical-mechanics heuristic for combinatorial optimization. It is derived from a model of a quantum bifurcation machine, and it runs on classical hardware. Source: Goto et al., Science Advances (2021), doi 10.1126/sciadv.abe7953.
-- Toshiba's third-generation SB algorithm gives each variable its own bifurcation parameter. Source: news.toshiba.com press release (2026).
+- Toshiba's third-generation SB algorithm gives each variable its own bifurcation parameter instead of one global parameter. Source: Toshiba press release (2026), and Physical Review Applied, 6 April 2026 (peer-reviewed).
 - A Python package, simulated-bifurcation, exists on PyPI. Check its version and license before adding it. Source: pypi.org/project/simulated-bifurcation.
 - Use classical solvers first. Keep quantum-inspired methods as an optional tier, as the kit's routing rule states. Source: DevGio kit rule (rd-sim-router description).
 

@@ -29,7 +29,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/01-engineering-web
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- The prefers-reduced-motion media query is widely available across browsers since January 2020. Use it to remove or replace motion. Source: developer.mozilla.org, prefers-reduced-motion (last modified June 2026).
+- The prefers-reduced-motion media query is widely available across browsers since January 2020. Use it to remove or replace motion. Source: developer.mozilla.org, prefers-reduced-motion (checked 10 Dec 2026).
 - CSS overrides do not stop JavaScript-driven motion. Gate parallax, scroll-library scenes and WebGL animation in script as well. Source: web.dev/articles/prefers-reduced-motion; W3C WCAG 2.1 technique SCR40.
 - WCAG 2.3.3 (Animation from Interactions) asks that motion triggered by interaction can be disabled unless it is essential. Source: accessibility.build/wcag/2-3-3 (secondary); W3C WCAG for the normative text.
 - Offer a page-level reduce-motion control that saves the choice, because many visitors do not know the operating-system setting. Source: accessibility.build/wcag/2-3-3 (secondary).

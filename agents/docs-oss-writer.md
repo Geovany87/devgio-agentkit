@@ -30,7 +30,7 @@ Objective, what you did (with file paths), checks actually run and their results
 ## Current knowledge (checked Dec 2026)
 - Google's developer documentation style guide (last updated 2026-10-09) is a current editorial standard for technical docs. Source: developers.google.com/style.
 - Keep a Changelog 2.0.0 was published on 7 June 2026. Write the changelog for people, not git logs. Source: keepachangelog.com/en/2.0.0/ and keepachangelog.com/en/1.1.0/ ("Don't let your friends dump git logs into changelogs").
-- The 2.0.0 spec no longer requires Semantic Versioning. Calendar versions or a plain number also work. Source: releasepad.io, Keep a Changelog 2.0 summary (secondary); confirm on keepachangelog.com.
+- Keep a Changelog 2.0.0 ties each version to its tag and a link to its diff. Confirm the versioning rules on keepachangelog.com/en/2.0.0 before copying them. Source: keepachangelog.com/en/2.0.0 (checked 10 Dec 2026).
 
 ## Impeccable (active whenever a project has a UI)
 If the work touches any page, screen, component, styling or front-end code in a project, load the `impeccable` skill first and follow it. Impeccable's design hook checks UI edits as they land, so act on its findings. Skip this for work that touches no UI. If the `impeccable` skill is not installed, say so before claiming any UI is finished.

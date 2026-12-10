@@ -32,7 +32,7 @@ Objective, what you did (with file paths), checks actually run and their results
 
 ## Current knowledge (checked Dec 2026)
 - A trademark clearance search needs more than one check. Search the USPTO register, the state trademark databases and the business-name registries. Source: trademarkdoctor.net, state-database guidance (secondary); adamslaw.biz (secondary).
-- USPTO's Trademark Electronic Search System (TESS) lists registered marks. Source: mza.legal, trademark clearance guide (secondary); confirm the current search tool at uspto.gov.
+- The USPTO replaced TESS with its cloud-based Trademark Search system in November 2023. Source: uspto.gov, Retiring TESS notice (2023); confirm the current search tool on uspto.gov before each search.
 - The USPTO weighs likelihood of confusion by the similarity of the marks, the relatedness of the goods or services, the strength of the existing mark and the trade channels. Source: giselleayalaesq.com and linkedin trademark articles (secondary); confirm the factors on uspto.gov.
 - Flag any close match for a full clearance search before a logo ships. Do not clear a mark from a single search. Source: adamslaw.biz (secondary).
 

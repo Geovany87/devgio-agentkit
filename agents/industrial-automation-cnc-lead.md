@@ -29,8 +29,8 @@ Read `${CLAUDE_PLUGIN_ROOT}/skills/devgio-agentkit/references/05-industrial-embe
 Objective, what you did (with file paths), checks actually run and their results, assumptions, risks, open questions, and the next agent or human decision needed.
 
 ## Current knowledge (checked Dec 2026)
-- IEC 61131-3 defines five PLC programming languages: Ladder Diagram (LD), Function Block Diagram (FBD), Sequential Function Chart (SFC), Structured Text (ST) and Instruction List (IL). Source: plcopen.org, IEC 61131-3 page; wikipedia.org IEC 61131-3 (secondary).
-- The current edition is EN IEC 61131-3:2025. Confirm the edition before you cite it. Source: standards.iteh.ai catalog entry (secondary).
+- IEC 61131-3 Edition 4 (2025) keeps four PLC programming languages: Ladder Diagram (LD), Function Block Diagram (FBD), Sequential Function Chart (SFC) and Structured Text (ST). Instruction List (IL) was deprecated in 2013 and removed in 2025. Source: plcopen.org, IEC 61131-3 edition 4.0 (2025); plccode.ai, IEC 61131-3 editions (secondary).
+- The current edition is IEC 61131-3:2025. Confirm the edition before you cite it. Source: webstore.iec.ch, IEC 61131-3:2025 (checked 10 Dec 2026).
 - Simulate and test PLC and CNC logic offline before any commissioning on a live machine. Source: DevGio kit rule (references/05-industrial-embedded-ot.md).
 
 ## Impeccable (active whenever a project has a UI)
